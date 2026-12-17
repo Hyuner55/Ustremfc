@@ -462,7 +462,7 @@ h1, h2, h3, h4, h5, h6 {
  .form-control {
 
      background-color: var(--team-black);
-     border: 1px solid var(--team-gold);
+     border: 1px solid var(--team-red);
      color: var(--team-gold);
  }
 
