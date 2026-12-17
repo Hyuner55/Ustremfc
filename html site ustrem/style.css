@@ -1,0 +1,497 @@
+ /*obsht css*/
+ 
+
+
+ :root {
+
+     --team-red: #c8102e;
+    
+     --team-black: #121212;
+
+     --team-solid-black:#000;
+
+     --team-gold : #C9A04A ;
+
+     --team-white: #999;
+    
+ }
+
+
+ body {
+
+     background-color: var(--team-black);
+     font-family: 'Montserrat', sans-serif;
+
+}
+  
+h1, h2, h3, h4, h5, h6 {
+
+    
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+ 
+
+}
+ 
+
+
+ .navbar {
+
+
+     background-color: var(--team-solid-black);
+     border-bottom: 3px solid var(--team-red);
+
+ }
+
+
+
+
+ .nav-link {
+
+   color : var(--team-gold);
+   transition: color 0.3s ease;
+
+
+ }
+
+ .nav-link:hover, .nav-link.active {
+
+     color: var(--team-red) !important;
+ }
+
+
+ .btn-custom {
+
+     border: 1px solid var(--team-red);
+     color: var(--team-gold);
+
+ }
+
+ .btn-custom:hover {
+
+     background-color:  var(--team-red);
+     color: var(--team-gold);
+ }
+
+.club-footer{
+
+    background-color:var(--team-solid-black);
+    color:  var(--team-gold);
+    border-top: 2px solid  var(--team-red);
+ }
+
+
+ 
+
+ .social-icons a {
+
+     color: var(--team-gold);
+     font-size: 3rem;
+
+ }
+
+
+
+ /* kalendar.html */
+
+
+.standings-table {
+
+    background-color: var(--team-solid-black);
+    color: var(--team-white);
+    border-color: var(--team-gold);
+}
+
+.standings-table th {
+
+    background-color: var(--team-solid-black);
+    color: var(--team-gold);
+    font-family: 'Oswald', sans-serif;
+    white-space: nowrap;
+}
+
+.standings-table td {
+
+
+    background-color: var(--team-black);
+    color: var(--team-white);
+}
+
+.standings-table .ustrem-row td {
+
+
+    color: var(--team-gold);
+    background-color: #302313;
+    border-top: 1px solid var(--team-gold);
+    border-bottom: 1px solid var(--team-gold);
+}
+
+
+
+.match-card {
+
+    background: var(--team-black);
+    border: 1px solid var(--team-gold);
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 850px;
+    margin: auto;
+    transition: 0.3s;
+}
+
+.match-card:hover {
+
+    border-color: var(--team-gold);
+}
+
+.match-info {
+
+    display: flex;
+    justify-content: space-between;
+    color: var(--team-gold);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.match-teams {
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.team img {
+
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.team h5 {
+
+    color: var(--team-gold);
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+}
+
+.vs {
+    color:var(--team-gold);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.match-location {
+    text-align: center;
+    color: var(--team-white);
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.match-location i {
+    color: var(--team-gold);
+    margin-right: 5px;
+}
+
+@media (max-width: 576px) {
+    .team img {
+        
+        width: 55px;
+        height: 55px;
+    }
+
+    .team h5 {
+
+
+        font-size: 15px;
+    }
+
+    .match-card {
+        padding: 15px 10px;
+    }
+}
+
+
+.match-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.match-controls button {
+
+    background: transparent;
+    border: 1px solid var(--team-gold);
+    color: var(--team-gold);
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.match-controls button:hover {
+    background: var(--team-gold);
+    color: var(--team-black);
+}
+
+.match-controls span {
+
+     color: var(--team-gold);
+    
+}
+
+
+.team{
+
+    width: 75px;
+    height: 75px;
+}
+
+
+
+
+
+ 
+    /*  istoriq.html */
+
+ .history-section {
+
+    background-color:var(--team-black);
+}
+
+.history-text {
+
+    color: var(--team-gold);
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+
+
+.history-video {
+
+    width: 100%;
+    height: 600px;
+    border: 2px solid var(--team-gold);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.history-video video {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+/* novini.html */
+
+
+.accordion-item {
+    background-color: var(--team-black);
+    border: 1px solid var(--team-gold);
+    margin-bottom: 10px;
+}
+
+.accordion-button {
+    background-color: var(--team-black);
+    color: var(--team-gold);
+    font-weight: 600;
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #2a1015;
+    color: var(--team-gold);
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: var(--team-gold);
+}
+
+.accordion-button::after {
+    filter: brightness(0) saturate(100%)
+            invert(73%) sepia(30%) saturate(600%)
+            hue-rotate(5deg);
+}
+
+.accordion-body {
+    background-color: var(--team-black);
+    color: var(--team-white);
+    line-height: 1.5;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+
+
+
+
+/* sponsor.html */
+
+
+
+
+ .sponsor-box {
+
+
+     height: 130px;
+     border-radius: 8px;
+
+
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+     padding: 20px;
+     transition: 0.3s;
+ }
+
+ .sponsor-box img {
+
+     max-width: 100%;
+     max-height: 85px;
+     object-fit: contain;
+
+ }
+
+ .sponsor-box:hover {
+     transform: translateY(-5px);
+ }
+
+
+
+
+
+ .club-info {
+
+     background-color: var(--team-black);
+     border: 2px solid var(--team-red);
+     border-radius: 10px;
+ }
+
+ .club-info i {
+     width: 30px;
+     text-align: center;
+ }
+
+ .club-info h6 {
+     font-weight: bold;
+ }
+
+
+
+
+
+
+
+/* kontakti.html */
+
+ .contacts-section {
+     background-color: var(--team-black);
+ }
+
+ .contact-map {
+     border: 2px solid var(--team-red);
+     border-radius: 10px;
+     overflow: hidden;
+     height: 400px;
+ }
+
+ .contact-map iframe {
+     width: 100%;
+     height: 100%;
+ }
+
+ .contact-form {
+
+     background-color: var(--team-black);
+     border: 2px solid var(--team-red);
+     border-radius: 10px;
+ }
+
+ .contact-form .form-control {
+     background-color: var(--team-black);
+     color: var(--team-gold);
+     border: 1px solid #555;
+ }
+
+ .contact-form .form-control::placeholder {
+     color: var(--team-white);
+     opacity: 2;
+ }
+
+ .contact-form .form-control:focus {
+     border-color: var(--team-gold);
+     box-shadow: 0 0 5px rgba(201, 160, 74, 0.4);
+ }
+
+ .contact-form .form-label {
+     color: var(--team-gold) !important;
+ }
+
+ .text{
+    color: var(--team-gold);
+ }
+
+
+
+
+
+/*login1.html */
+
+ .custom-card {
+     color: var(--team-gold);
+     background-color: var(--team-black);
+     border: 1px solid var(--team-red);
+     border-radius: 10px;
+
+ }
+
+ .form-control {
+
+     background-color: var(--team-black);
+     border: 1px solid var(--team-white);
+     color: var(--team-gold);
+ }
+
+ .form-control:focus {
+     background-color: #333;
+     border-color: var(--team-red);
+     color: var(--team-gold);
+     box-shadow: 0 0 0 0.25rem rgba(200, 16, 46, 0.25);
+ }
+
+ .form-label {
+
+     color: var(--team-gold);
+ }
+
+ 
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
